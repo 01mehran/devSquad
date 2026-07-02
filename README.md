@@ -1,1 +1,1 @@
-morteza and mehran
+morteza and mehran are friends .
